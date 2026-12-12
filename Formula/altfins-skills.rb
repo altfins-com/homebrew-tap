@@ -1,9 +1,9 @@
 class AltfinsSkills < Formula
   desc "Install and package reusable altFINS AI skills"
   homepage "https://github.com/altfins-com/altfins-ai-skills"
-  url "https://github.com/altfins-com/altfins-ai-skills/releases/download/v1.1.1/altfins-ai-skills-src.tar.gz"
-  sha256 "825bceea7ea084b7e4f9d92c2895513b0471636980d391302bd5e153f5784112"
-  version "1.1.1"
+  url "https://github.com/altfins-com/altfins-ai-skills/releases/download/v1.2.0/altfins-ai-skills-src.tar.gz"
+  sha256 "3560d37074834a9e9f54cb0e7e1f2dc95183dd8cf2cd3bc10be4e33dd3e62b27"
+  version "1.2.0"
   license "Apache-2.0"
 
   depends_on "python@3.12"
