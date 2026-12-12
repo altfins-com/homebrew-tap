@@ -5,21 +5,21 @@
 class Af < Formula
   desc "altFINS CLI for market data, analytics, signals, and TUI workflows"
   homepage "https://altfins.com"
-  version "1.2.1"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/altfins-com/altfins-cli/releases/download/v1.2.1/af_1.2.1_darwin_amd64.tar.gz"
-      sha256 "b7715d8aa874607326242497267c9c76ba59034751367d299cbe3e737a662a2d"
+      url "https://github.com/altfins-com/altfins-cli/releases/download/v1.3.0/af_1.3.0_darwin_amd64.tar.gz"
+      sha256 "b76bbe8e525837d6897446bee1b433c52760f877c63216b782a2ea1df78c586f"
 
       define_method(:install) do
         bin.install "af"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/altfins-com/altfins-cli/releases/download/v1.2.1/af_1.2.1_darwin_arm64.tar.gz"
-      sha256 "1e01ce57c7886aea642680835ea760547bfa80861cee127be3a3083d4a2d29aa"
+      url "https://github.com/altfins-com/altfins-cli/releases/download/v1.3.0/af_1.3.0_darwin_arm64.tar.gz"
+      sha256 "3880f7e95afc18406bee887e1085363ec099a4f9c18d5ed490dc724eab4f19a6"
 
       define_method(:install) do
         bin.install "af"
@@ -29,15 +29,15 @@ class Af < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/altfins-com/altfins-cli/releases/download/v1.2.1/af_1.2.1_linux_amd64.tar.gz"
-      sha256 "45faec62a250c9db2d2b023ec67df5050fc36b81226d4c9f79db82c74c1a158e"
+      url "https://github.com/altfins-com/altfins-cli/releases/download/v1.3.0/af_1.3.0_linux_amd64.tar.gz"
+      sha256 "4a0dcd8fe49194054fa6c5f77206a77e36abafc1b967d21ccf5e5bf3fead1ea9"
       define_method(:install) do
         bin.install "af"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/altfins-com/altfins-cli/releases/download/v1.2.1/af_1.2.1_linux_arm64.tar.gz"
-      sha256 "119b9b5485210aadf6f3c96898c8acd64d9ec8436578ec478623c06ef51b4b15"
+      url "https://github.com/altfins-com/altfins-cli/releases/download/v1.3.0/af_1.3.0_linux_arm64.tar.gz"
+      sha256 "3b074073b684774a5685623191df6d52c14ad61afc1088d370af2da1d47021e9"
       define_method(:install) do
         bin.install "af"
       end
